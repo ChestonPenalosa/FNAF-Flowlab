@@ -1,0 +1,1 @@
+{"animations":[{"name":"InSuit","delay":5,"offsets":[{"x":1,"y":0}]},{"name":"StandUp","delay":5,"offsets":[{"x":1,"y":2}]},{"name":"Laugh","delay":10,"offsets":[{"x":2,"y":0},{"x":0,"y":1}]},{"name":"Springlock1","delay":5,"offsets":[{"x":1,"y":1}]},{"name":"Springlock2","delay":5,"offsets":[{"x":2,"y":1}]},{"name":"Springlock3","delay":5,"offsets":[{"x":0,"y":2}]}]}
